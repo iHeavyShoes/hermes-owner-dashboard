@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-11-08T17:00:00+00:00",
+  "writer": "sample_snapshot_writer 1.0",
+  "lists": [
+    {"id": "list-main", "title": "Sample main list", "count": 5, "truncated": false},
+    {"id": "list-shop", "title": "Sample: shopping", "count": 1, "truncated": false}
+  ],
+  "items": [
+    {"id": "tk-overdue", "list": "Sample main list", "list_id": "list-main", "title": "Sample: pay the sample bill", "due": "2026-11-05", "updated": "2026-11-01T09:00:00.000Z"},
+    {"id": "tk-today", "list": "Sample main list", "list_id": "list-main", "title": "Sample: call the sample office", "due": "2026-11-08", "updated": "2026-11-07T09:00:00.000Z"},
+    {"id": "tk-notes", "list": "Sample main list", "list_id": "list-main", "title": "Sample: sign the sample form", "due": "2026-11-09", "notes": "Sample private notes\nSecond line", "updated": "2026-11-08T10:00:00.000Z"},
+    {"id": "tk-milk", "list": "Sample: shopping", "list_id": "list-shop", "title": "Sample: milk", "due": "2026-11-09", "updated": "2026-11-08T08:00:00.000Z"},
+    {"id": "tk-later", "list": "Sample main list", "list_id": "list-main", "title": "Sample: renew the sample contract", "due": "2026-11-14", "updated": "2026-10-01T09:00:00.000Z"},
+    {"id": "tk-nodue", "list": "Sample main list", "list_id": "list-main", "title": "Sample: tidy the sample storage", "updated": "2026-10-20T09:00:00.000Z"},
+    {"id": "tk-notes", "list": "Sample main list", "list_id": "list-main", "title": "Duplicate", "due": "2026-11-09", "updated": "2026-11-08T10:00:00.000Z"},
+    {"id": "../../etc", "list": "x", "title": "Invalid id", "updated": ""},
+    "not-an-object"
+  ]
+}

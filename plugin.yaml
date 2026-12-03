@@ -1,0 +1,10 @@
+name: owner-board
+version: "1.0.0"
+manifest_version: 2
+description: "Owner Dashboard: a customizable Hermes Desktop pane for everything that waits on you. Read-only snapshots (tasks, calendar, insights), Kanban cards marked for you, and backlog items. Other agents' data is never written; changes are routed to the owning agent as Kanban cards."
+author: "JD contributors"
+license: MIT
+provides_tools: []
+provides_hooks: []
+capabilities: []
+python_dependencies: []

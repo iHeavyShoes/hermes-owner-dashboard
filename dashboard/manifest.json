@@ -1,0 +1,11 @@
+{
+  "name": "owner-board",
+  "label": "Owner Dashboard",
+  "description": "Everything that waits on you, in one Desktop pane.",
+  "icon": "ListChecks",
+  "version": "1.0.0",
+  "tab": {
+    "hidden": true
+  },
+  "api": "plugin_api.py"
+}

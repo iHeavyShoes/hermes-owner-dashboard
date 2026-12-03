@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-11-08T10:00:00+00:00",
+  "data_freshness": "Sample: data up to Nov 7; missing: sample account B",
+  "items": [
+    {"id": "in-sample-subscription", "kind": "tracking", "title": "Sample: new monthly subscription",
+     "summary": "A recurring charge that started this month", "detail": "Sample detail that appears only on expand."},
+    {"id": "in-sample-update", "kind": "update", "title": "Sample: update", "summary": "One line"},
+    {"id": "in-sample-optimize", "kind": "optimization", "title": "Sample: optimization idea",
+     "summary": "Two subscriptions could be merged", "detail": ""},
+    {"id": "bad id", "kind": "tracking", "title": "Invalid", "summary": "x"},
+    {"id": "in-unknown-kind", "kind": "gossip", "title": "Unknown kind", "summary": "x"},
+    {"id": "in-sample-update", "kind": "update", "title": "Duplicate", "summary": "x"}
+  ]
+}

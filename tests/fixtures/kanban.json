@@ -1,0 +1,34 @@
+{
+  "list": [
+    {"id": "t_aaaa1111", "title": "Sample: approve the draft", "status": "blocked", "created_at": 1794000000},
+    {"id": "t_bbbb2222", "title": "Sample: blocked on the orchestrator", "status": "blocked", "created_at": 1794000100},
+    {"id": "t_cccc3333", "title": "Sample: marker in the block reason", "status": "blocked", "created_at": 1794000200},
+    {"id": "t_dddd4444", "title": "Sample: marker in the middle", "status": "blocked", "created_at": 1794000300}
+  ],
+  "show": {
+    "t_aaaa1111": {
+      "task": {"id": "t_aaaa1111", "title": "Sample: approve the draft", "status": "blocked", "created_at": 1794000000},
+      "comments": [
+        {"author": "default", "body": "#owner-only old: please check", "created_at": 1794000010},
+        {"author": "default", "body": "#owner-only approve the sample text for publishing (about 5 minutes)", "created_at": 1794000020},
+        {"author": "owner", "body": "I will check this evening", "created_at": 1794000030}
+      ],
+      "events": [{"kind": "blocked", "payload": {"reason": "waiting"}, "created_at": 1794000015}]
+    },
+    "t_bbbb2222": {
+      "task": {"id": "t_bbbb2222", "title": "Sample: blocked on the orchestrator", "status": "blocked", "created_at": 1794000100},
+      "comments": [{"author": "default", "body": "the orchestrator is checking", "created_at": 1794000110}],
+      "events": [{"kind": "blocked", "payload": {"reason": "needs the orchestrator"}, "created_at": 1794000105}]
+    },
+    "t_cccc3333": {
+      "task": {"id": "t_cccc3333", "title": "Sample: marker in the block reason", "status": "blocked", "created_at": 1794000200},
+      "comments": [],
+      "events": [{"kind": "blocked", "payload": {"reason": "#owner-only sign in to the sample service on the phone"}, "created_at": 1794000210}]
+    },
+    "t_dddd4444": {
+      "task": {"id": "t_dddd4444", "title": "Sample: marker in the middle", "status": "blocked", "created_at": 1794000300},
+      "comments": [{"author": "default", "body": "not leading #owner-only does not count", "created_at": 1794000310}],
+      "events": []
+    }
+  }
+}
